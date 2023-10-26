@@ -61,3 +61,7 @@ dependencies {
     //Image picker
     implementation 'com.github.dhaval2404:imagepicker:2.1'
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
